@@ -1095,5 +1095,552 @@
       "email": "",
       "institution": "VentureWell"
     }
+  },
+  {
+    "id": 5001,
+    "name": "MIT $100K Entrepreneurship Competition",
+    "category": "College",
+    "focus": "All sectors; multi-phase launch program",
+    "region": "National",
+    "date": "2026-05-15",
+    "deadline": "2026-02-26",
+    "prize": "$300,000+ total non-dilutive; $100,000 grand prize at Launch",
+    "prizeDetails": [
+      "$100,000 Launch grand prize",
+      "$300,000+ distributed across Pitch, Accelerate, and Launch phases",
+      "Non-dilutive funding; all teams must include at least one MIT student"
+    ],
+    "location": "Cambridge, MA",
+    "mode": "In Person",
+    "criteria": "Teams must include at least one full-time MIT student; non-MIT members welcome. Annual multi-phase competition: Pitch (fall) → Accelerate (winter) → Launch (spring).",
+    "timings": "Pitch phase opens September; Accelerate deadline Feb 26; Launch finals in May",
+    "link": "https://www.mit100k.org/",
+    "coordinates": [42.3601, -71.0942],
+    "status": "upcoming",
+    "organizer": {
+      "name": "MIT $100K Entrepreneurship Competition",
+      "email": "100kcx@mit.edu",
+      "institution": "Massachusetts Institute of Technology"
+    }
+  },
+  {
+    "id": 5002,
+    "name": "Harvard President's Innovation Challenge (PIC)",
+    "category": "College",
+    "focus": "All sectors; Harvard-affiliated ventures",
+    "region": "National",
+    "date": "2026-05-06",
+    "deadline": "2025-12-08",
+    "prize": "$500,000+ total; $75,000 and $25,000 per track",
+    "prizeDetails": [
+      "$75,000 first prize per track",
+      "$25,000 second prize per track",
+      "Ingenuity Awards up to $2,500 for early-stage ideas",
+      "Powered by the Bertarelli Foundation"
+    ],
+    "location": "Cambridge, MA",
+    "mode": "In Person",
+    "criteria": "At least one founder must be a current Harvard student (not graduating before May 2026); ventures must have raised ≤$750,000 in dilutive funding. Previous $75K or $25K PIC winners are ineligible.",
+    "timings": "Student application deadline Dec 8, 2025; finalist pitches at awards ceremony May 6, 2026",
+    "link": "https://innovationlabs.harvard.edu/presidents-innovation-challenge",
+    "coordinates": [42.377, -71.1167],
+    "status": "upcoming",
+    "organizer": {
+      "name": "Harvard Innovation Labs",
+      "email": "",
+      "institution": "Harvard University"
+    }
+  },
+  {
+    "id": 5003,
+    "name": "HBS New Venture Competition",
+    "category": "College",
+    "focus": "Business & social enterprise (two tracks)",
+    "region": "National",
+    "date": "2026-03-05",
+    "deadline": "2025-12-03",
+    "prize": "$75,000 winner + $25,000 runner-up per track + $5,000 audience prizes",
+    "prizeDetails": [
+      "$75,000 grand prize per track (Rock Business & Social Enterprise)",
+      "$25,000 runner-up per track",
+      "$5,000 audience choice awards"
+    ],
+    "location": "Boston, MA",
+    "mode": "In Person",
+    "criteria": "Harvard Business School students and MBA community. Rock Business Track focuses on market-value ventures; Social Enterprise Track focuses on ventures creating social change.",
+    "timings": "Registration deadline Dec 3, 2025; semifinals Feb; finale at Klarman Hall Mar 5, 2026",
+    "link": "https://www.hbs.edu/newventurecompetition",
+    "coordinates": [42.3665, -71.1208],
+    "status": "past",
+    "organizer": {
+      "name": "Harvard Business School Rock Center",
+      "email": "",
+      "institution": "Harvard Business School"
+    }
+  },
+  {
+    "id": 5004,
+    "name": "Penn Wharton Venture Lab Startup Challenge",
+    "category": "College",
+    "focus": "All sectors",
+    "region": "National",
+    "date": "2026-05-01",
+    "deadline": "2026-01-11",
+    "prize": "$200,000+ total; $50,000 Perlman Grand Prize",
+    "prizeDetails": [
+      "$50,000 Perlman Grand Prize",
+      "$15,000 Runner-Up",
+      "$10,000 Innovation Award",
+      "Additional in-kind support and resources"
+    ],
+    "location": "Philadelphia, PA",
+    "mode": "In Person",
+    "criteria": "Open to all currently enrolled University of Pennsylvania students across all schools and degree programs.",
+    "timings": "Application deadline Jan 11, 2026; Semifinals Mar 20, 2026; Finals May 1, 2026 at Tangen Hall",
+    "link": "https://venturelab.upenn.edu/startup-challenge",
+    "coordinates": [39.9522, -75.1932],
+    "status": "upcoming",
+    "organizer": {
+      "name": "Venture Lab at Penn / Wharton Entrepreneurship",
+      "email": "",
+      "institution": "University of Pennsylvania"
+    }
+  },
+  {
+    "id": 5005,
+    "name": "VentureCat (Northwestern University)",
+    "category": "College",
+    "focus": "All sectors",
+    "region": "Midwest",
+    "date": "2026-05-01",
+    "deadline": "2026-02-15",
+    "prize": "$100,000+ in non-dilutive prize money",
+    "prizeDetails": [
+      "$100,000+ distributed to winning student ventures",
+      "Non-dilutive funding",
+      "Access to Northwestern's entrepreneurship network"
+    ],
+    "location": "Evanston, IL",
+    "mode": "In Person",
+    "criteria": "Northwestern University students and recent alumni. Annual pitch competition culminating in spring.",
+    "timings": "Fall info sessions; applications winter; finals in spring",
+    "link": "https://www.venturecat.northwestern.edu/",
+    "coordinates": [42.0565, -87.6753],
+    "status": "upcoming",
+    "organizer": {
+      "name": "The Garage at Northwestern",
+      "email": "venturecat@northwestern.edu",
+      "institution": "Northwestern University"
+    }
+  },
+  {
+    "id": 5006,
+    "name": "Chicago Booth New Venture Challenge (Edward L. Kaplan, '71)",
+    "category": "College",
+    "focus": "All sectors; year-long business launch program",
+    "region": "National",
+    "date": "2026-06-04",
+    "deadline": "2026-01-21",
+    "prize": "$1,000,000+ in cash and in-kind prizes",
+    "prizeDetails": [
+      "$1M+ in prizes at 2026 finals (historically up to $2.267M)",
+      "Ranked #1 university accelerator program in the nation",
+      "Access to Polsky Center resources, mentors, and investor network"
+    ],
+    "location": "Chicago, IL",
+    "mode": "In Person",
+    "criteria": "University of Chicago community. Year-long program: classroom sessions spring quarter followed by finals.",
+    "timings": "Application deadline Jan 21, 2026; 25 teams advance to classroom sessions; finals June 4, 2026",
+    "link": "https://polsky.uchicago.edu/programs-events/new-venture-challenge/",
+    "coordinates": [41.7886, -87.5987],
+    "status": "upcoming",
+    "organizer": {
+      "name": "Polsky Center for Entrepreneurship and Innovation",
+      "email": "",
+      "institution": "University of Chicago Booth School of Business"
+    }
+  },
+  {
+    "id": 5007,
+    "name": "Georgia Tech InVenture Prize",
+    "category": "College",
+    "focus": "Undergraduate invention & commercialization",
+    "region": "South",
+    "date": "2026-03-12",
+    "deadline": "2025-11-01",
+    "prize": "$20,000 first place + $10,000 second place + free patent filings",
+    "prizeDetails": [
+      "$20,000 first-place prize",
+      "$10,000 second-place prize",
+      "Free U.S. patent filings (~$20,000 value each) for winners",
+      "Spot in Flashpoint, Georgia Tech's startup accelerator"
+    ],
+    "location": "Atlanta, GA",
+    "mode": "In Person",
+    "criteria": "Georgia Tech undergraduate students and recent BS graduates. Open to all academic backgrounds; teams compete through multiple rounds from ~72 initial teams to 6 finalists.",
+    "timings": "Applications open fall semester; multi-round eliminations; live finals in March (Emmy Award-winning PBS broadcast)",
+    "link": "https://inventureprize.gatech.edu/",
+    "coordinates": [33.7756, -84.3963],
+    "status": "past",
+    "organizer": {
+      "name": "Georgia Tech InVenture Prize Program",
+      "email": "",
+      "institution": "Georgia Institute of Technology"
+    }
+  },
+  {
+    "id": 5008,
+    "name": "Startup Columbia Venture Competition",
+    "category": "College",
+    "focus": "All sectors",
+    "region": "Northeast",
+    "date": "2026-05-01",
+    "deadline": "2026-01-15",
+    "prize": "Up to $25,000 non-dilutive (HGB Foundation Prize) + fellowship",
+    "prizeDetails": [
+      "Helen Gurley Brown Foundation Prize: up to $25,000",
+      "Paid 12-week summer entrepreneurship fellowships for top 3 teams",
+      "Final summer program competition: up to $100,000 additional award"
+    ],
+    "location": "New York, NY",
+    "mode": "In Person",
+    "criteria": "Early-stage ventures founded, managed, and owned by current Columbia University students or recent Columbia alumni. Applications open in early January annually.",
+    "timings": "Applications open January; semi-finals spring; finals in May; summer fellowship program follows",
+    "link": "https://entrepreneurship.columbia.edu/startupcolumbia/",
+    "coordinates": [40.8075, -73.9626],
+    "status": "upcoming",
+    "organizer": {
+      "name": "Columbia Entrepreneurship",
+      "email": "",
+      "institution": "Columbia University"
+    }
+  },
+  {
+    "id": 5009,
+    "name": "Mays AI in Business Pitch Competition (Texas A&M)",
+    "category": "College",
+    "focus": "AI-powered ventures & business innovation",
+    "region": "National",
+    "date": "2026-10-15",
+    "deadline": "2026-08-15",
+    "prize": "$250,000 first place; $175,000+ total prizes",
+    "prizeDetails": [
+      "$250,000 first-place prize",
+      "$175,000+ total prize pool across categories",
+      "National undergraduate competition"
+    ],
+    "location": "College Station, TX",
+    "mode": "In Person",
+    "criteria": "National undergraduate student teams developing AI-powered business ventures. Open to all U.S. universities.",
+    "timings": "Submissions open January 2026; finals in October 2026",
+    "link": "https://mays.tamu.edu/ai/competition/",
+    "coordinates": [30.628, -96.3344],
+    "status": "upcoming",
+    "organizer": {
+      "name": "Mays Business School",
+      "email": "",
+      "institution": "Texas A&M University"
+    }
+  },
+  {
+    "id": 5010,
+    "name": "Cozad New Venture Challenge (University of Illinois)",
+    "category": "College",
+    "focus": "All sectors; venture creation program",
+    "region": "Midwest",
+    "date": "2026-05-01",
+    "deadline": "2026-02-01",
+    "prize": "$100,000 grand prize; $700,000+ total",
+    "prizeDetails": [
+      "$100,000 grand prize (landmark first in 26-year history via TechNexus Venture Collaborative)",
+      "$550,000+ in funding for competing teams",
+      "$700,000+ total prizes distributed"
+    ],
+    "location": "Champaign, IL",
+    "mode": "In Person",
+    "criteria": "Open to all University of Illinois students across all majors. Interdisciplinary teams encouraged.",
+    "timings": "Registration deadline Feb 1, 2026; competition runs through spring semester",
+    "link": "https://tec.illinois.edu/programs/cozad",
+    "coordinates": [40.102, -88.2272],
+    "status": "upcoming",
+    "organizer": {
+      "name": "Technology Entrepreneur Center (TEC)",
+      "email": "",
+      "institution": "University of Illinois Urbana-Champaign"
+    }
+  },
+  {
+    "id": 5011,
+    "name": "Blue Ocean Student Entrepreneur Competition",
+    "category": "College",
+    "focus": "All sectors; international",
+    "region": "International",
+    "date": "2026-05-13",
+    "deadline": "2026-04-01",
+    "prize": "$1,000 first place + regional and people's choice awards",
+    "prizeDetails": [
+      "$1,000 First Place",
+      "$750 Second Place",
+      "$500 Third Place",
+      "$750 People's Choice Award",
+      "6 Regional Awards of $500 each"
+    ],
+    "location": "Virtual",
+    "mode": "Virtual",
+    "criteria": "University students worldwide. Open to individual or team entries pitching innovative business ideas.",
+    "timings": "International competition; winner announcement May 13, 2026",
+    "link": "https://blueoceancompetition.org/",
+    "coordinates": [37.0902, -95.7129],
+    "status": "upcoming",
+    "organizer": {
+      "name": "Blue Ocean Student Entrepreneur Competition",
+      "email": "",
+      "institution": ""
+    }
+  },
+  {
+    "id": 5012,
+    "name": "WBENC Collegiate Accelerator",
+    "category": "College",
+    "focus": "Women-owned businesses",
+    "region": "National",
+    "date": "2026-06-15",
+    "deadline": "2026-03-31",
+    "prize": "Access to WBENC National Conference + pitch competition prizes (varies)",
+    "prizeDetails": [
+      "4-week intensive virtual educational cohort",
+      "Semi-Final pitch competition for top founders",
+      "Winner advances to WBENC National Conference pitch event",
+      "Mentorship and access to corporate supplier network"
+    ],
+    "location": "Virtual (cohort) + Nashville, TN (National Conference)",
+    "mode": "Hybrid",
+    "criteria": "Women-owned student businesses. Cohort participants in April; semi-final round culminates in a pitch competition for a chance to attend the WBENC National Conference.",
+    "timings": "April 2026 virtual cohort; semi-final pitch competition; finals at WBENC National Conference in June",
+    "link": "https://www.wbenc.org/programs/collegiate-accelerator/",
+    "coordinates": [36.1627, -86.7816],
+    "status": "upcoming",
+    "organizer": {
+      "name": "Women's Business Enterprise National Council (WBENC)",
+      "email": "",
+      "institution": "WBENC"
+    }
+  },
+  {
+    "id": 5013,
+    "name": "InNOLEvation Challenge (FSU)",
+    "category": "College",
+    "focus": "New venture; all sectors",
+    "region": "South",
+    "date": "2026-04-15",
+    "deadline": "2026-02-15",
+    "prize": "Cash prizes (varies annually)",
+    "prizeDetails": [
+      "FSU's largest new venture competition",
+      "Multiple prize tiers across tracks"
+    ],
+    "location": "Tallahassee, FL",
+    "mode": "In Person",
+    "criteria": "Florida State University students. Annual competition organized by the Jim Moran College of Entrepreneurship.",
+    "timings": "Applications in spring; finals in April",
+    "link": "https://jimmorancollege.fsu.edu/student-engagement/competitions/fsu-competitions",
+    "coordinates": [30.4418, -84.2985],
+    "status": "upcoming",
+    "organizer": {
+      "name": "Jim Moran College of Entrepreneurship",
+      "email": "",
+      "institution": "Florida State University"
+    }
+  },
+  {
+    "id": 5014,
+    "name": "Startup Yale",
+    "category": "College",
+    "focus": "All sectors",
+    "region": "Northeast",
+    "date": "2026-04-30",
+    "deadline": "2026-02-01",
+    "prize": "Cash prizes (varies annually; $50K+ pool in recent years)",
+    "prizeDetails": [
+      "10th anniversary competition in 2025 built significant momentum",
+      "Multiple category awards",
+      "Community prizes from Yale and Greater New Haven innovation ecosystem"
+    ],
+    "location": "New Haven, CT",
+    "mode": "In Person",
+    "criteria": "Yale University students and affiliates. Inspires bold ideas and empowers student entrepreneurs.",
+    "timings": "Annual spring competition; 10 years running",
+    "link": "https://city.yale.edu/funding/startup-yale-prizes",
+    "coordinates": [41.3163, -72.9223],
+    "status": "upcoming",
+    "organizer": {
+      "name": "Tsai Center for Innovative Thinking at Yale (Tsai CITY)",
+      "email": "",
+      "institution": "Yale University"
+    }
+  },
+  {
+    "id": 6001,
+    "name": "MIT Climate & Energy Prize (MIT CEP)",
+    "category": "College",
+    "focus": "Climate & energy startups",
+    "region": "International",
+    "date": "2026-04-17",
+    "deadline": "2026-01-11",
+    "prize": "$100,000 grand prize; $3.4M+ awarded since 2007",
+    "prizeDetails": [
+      "$100,000 grand prize",
+      "Runner-up awards of $7,000 each",
+      "World-class mentorship throughout multi-round competition",
+      "Alumni have raised $4.6B+ in follow-on funding"
+    ],
+    "location": "Boston, MA (Grand Finals); global semi-finals in Singapore, Munich",
+    "mode": "Hybrid",
+    "criteria": "University student teams worldwide (not MIT-only). Ventures must address climate and energy challenges. No MIT affiliation required.",
+    "timings": "Apps opened Nov 3, 2025; early deadline Dec 21, 2025; final deadline Jan 11, 2026; virtual first round Feb 2–6; semi-finals Feb–Mar; Grand Finals Apr 16–17, 2026 in Boston",
+    "link": "https://cep.mit.edu/",
+    "coordinates": [42.3601, -71.0942],
+    "status": "upcoming",
+    "organizer": {
+      "name": "MIT Climate & Energy Prize",
+      "email": "",
+      "institution": "Massachusetts Institute of Technology"
+    }
+  },
+  {
+    "id": 6002,
+    "name": "Global Student Entrepreneur Awards (GSEA)",
+    "category": "College",
+    "focus": "Student-owned & operated businesses",
+    "region": "International",
+    "date": "2026-06-15",
+    "deadline": "2026-01-15",
+    "prize": "$100,000+ in cash prizes",
+    "prizeDetails": [
+      "$100,000+ total cash prizes",
+      "Fully sponsored trip to regional and global rounds for advancing teams",
+      "Global Finals held in Cape Town, South Africa",
+      "Featured in the Start it Up series (10M+ YouTube views)"
+    ],
+    "location": "100+ cities worldwide; Global Finals in Cape Town, South Africa",
+    "mode": "In Person",
+    "criteria": "Current university or college students who own AND operate a business while attending school. Must have a growing, active business — not just an idea. Deadlines vary by local chapter.",
+    "timings": "Local competitions in 100+ cities throughout the year → regional rounds → Global Semi-Finals & Finals in June",
+    "link": "https://eonetwork.org/gsea/",
+    "coordinates": [0, 0],
+    "status": "upcoming",
+    "organizer": {
+      "name": "Entrepreneurs' Organization (EO)",
+      "email": "",
+      "institution": "Entrepreneurs' Organization"
+    }
+  },
+  {
+    "id": 6003,
+    "name": "SEC Pitch Competition",
+    "category": "College",
+    "focus": "All sectors; SEC university teams",
+    "region": "South",
+    "date": "2026-04-04",
+    "deadline": "2026-02-01",
+    "prize": "Cash prize (amount varies)",
+    "prizeDetails": [
+      "Cash prize for winning team",
+      "15 SEC university teams compete",
+      "Funding and recognition for innovative business ideas"
+    ],
+    "location": "Auburn, AL",
+    "mode": "In Person",
+    "criteria": "Student teams representing Southeastern Conference (SEC) universities. Each school sends a representative team to compete for funding and recognition.",
+    "timings": "April 3–4, 2026",
+    "link": "https://harbert.auburn.edu/events/pitch-competitions/index.html",
+    "coordinates": [32.6099, -85.4808],
+    "status": "past",
+    "organizer": {
+      "name": "Harbert College of Business",
+      "email": "",
+      "institution": "Auburn University"
+    }
+  },
+  {
+    "id": 6004,
+    "name": "Auburn Tiger Cage Business Idea Competition",
+    "category": "College",
+    "focus": "Early-stage business ideas",
+    "region": "South",
+    "date": "2026-03-01",
+    "deadline": "2025-11-01",
+    "prize": "Startup capital + cash prize",
+    "prizeDetails": [
+      "Startup capital for winning team",
+      "Cash prize awards",
+      "Mentorship and support to bring ideas to market"
+    ],
+    "location": "Auburn, AL",
+    "mode": "In Person",
+    "criteria": "Auburn University students with innovative early-stage products or service ideas. Annual competition running September through March.",
+    "timings": "Competition runs September 2025 – March 2026",
+    "link": "https://harbert.auburn.edu/events/pitch-competitions/index.html",
+    "coordinates": [32.6099, -85.4808],
+    "status": "past",
+    "organizer": {
+      "name": "Harbert College of Business",
+      "email": "",
+      "institution": "Auburn University"
+    }
+  },
+  {
+    "id": 6005,
+    "name": "Rutgers Business School Annual Business Plan Competition",
+    "category": "College",
+    "focus": "Business plan & venture pitch",
+    "region": "Northeast",
+    "date": "2026-04-15",
+    "deadline": "2025-12-15",
+    "prize": "$50,000 total cash prizes",
+    "prizeDetails": [
+      "$50,000 in total cash prizes across award tiers",
+      "Feedback and mentoring from judges throughout the process"
+    ],
+    "location": "New Brunswick, NJ",
+    "mode": "In Person",
+    "criteria": "Open to all Rutgers Business School students. Submit a 1-page executive summary Sept–mid-December; selected teams advance to submit full business plan; finalists pitch live in April.",
+    "timings": "Executive summary submission Sept–Dec 15, 2025; full business plan round winter; pitch day in April 2026",
+    "link": "https://business.rutgers.edu/",
+    "coordinates": [40.5008, -74.4474],
+    "status": "upcoming",
+    "organizer": {
+      "name": "Rutgers Business School",
+      "email": "",
+      "institution": "Rutgers University"
+    }
+  },
+  {
+    "id": 6006,
+    "name": "Rutgers ScarletPitch",
+    "category": "College",
+    "focus": "New venture pitch; social impact (Hult Prize component)",
+    "region": "Northeast",
+    "date": "2026-03-01",
+    "deadline": "2026-01-31",
+    "prize": "Cash prizes; winner advances to GSEA regional and Hult Prize regionals",
+    "prizeDetails": [
+      "Combined UpitchNJ and Hult Prize campus competition",
+      "Winners advance to GSEA regional competition",
+      "Winners advance to Hult Prize regional competition",
+      "Training workshops available to all applicants"
+    ],
+    "location": "New Brunswick, NJ",
+    "mode": "In Person",
+    "criteria": "Open to all Rutgers undergraduate and graduate students. Celebrates 10 years in 2025. Hosted late February or early March annually.",
+    "timings": "Hosted late February or early March; training workshops available to applicants beforehand",
+    "link": "https://innovate.njaes.rutgers.edu/competitions-2/",
+    "coordinates": [40.5008, -74.4474],
+    "status": "past",
+    "organizer": {
+      "name": "Rutgers Entrepreneurship Coalition",
+      "email": "",
+      "institution": "Rutgers University"
+    }
   }
 ]
