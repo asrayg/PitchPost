@@ -72,7 +72,7 @@ export default function Footer() {
           <button
             type="submit"
             disabled={status === "loading"}
-            className="text-sm font-medium px-4 py-2 bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 rounded-md hover:bg-neutral-700 dark:hover:bg-neutral-200 transition-colors disabled:opacity-50"
+            className="text-sm font-medium px-4 py-2 border border-neutral-300 dark:border-neutral-600 text-neutral-700 dark:text-neutral-300 rounded-md hover:border-neutral-500 dark:hover:border-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors disabled:opacity-50"
           >
             {status === "loading"
               ? "..."
@@ -93,7 +93,7 @@ export default function Footer() {
         <p>
           &copy; 2025 PitchPost &middot; Made by{" "}
           <a
-            href="https://asraygopa.me"
+            href="https://asraygopa.com"
             target="_blank"
             rel="noopener noreferrer"
             className="text-neutral-700 dark:text-neutral-300 underline underline-offset-2 hover:no-underline"
