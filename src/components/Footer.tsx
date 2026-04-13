@@ -1,6 +1,6 @@
 "use client";
 import confetti from "canvas-confetti";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { supabase } from "../utils/supabaseClient";
 
 export default function Footer() {
@@ -32,26 +32,27 @@ export default function Footer() {
       setEmail("");
 
       confetti({
-        particleCount: 120,
-        spread: 80,
-        origin: { y: 0.7 },
+        particleCount: 80,
+        spread: 60,
+        origin: { y: 0.8 },
+        colors: ["#171717", "#737373", "#a3a3a3"],
       });
     }
   };
 
   return (
-    <footer className="mt-16 border-t border-gray-300 dark:border-neutral-800 bg-gray-50 dark:bg-neutral-900 py-10 px-6 text-center">
-      <div className="max-w-4xl mx-auto space-y-6">
-        <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-100">
-          🚀 Stay in the Loop
+    <footer className="border-t border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 py-12 px-6">
+      <div className="max-w-md mx-auto text-center space-y-5">
+        <h3 className="text-sm font-medium uppercase tracking-wider text-neutral-900 dark:text-white">
+          Stay Updated
         </h3>
-        <p className="text-gray-600 dark:text-gray-400 text-sm">
-          Get updates on upcoming pitch competitions directly to your inbox.
+        <p className="text-sm text-neutral-500 dark:text-neutral-400">
+          Get notified about upcoming pitch competitions.
         </p>
 
         <form
           onSubmit={handleSubscribe}
-          className="flex flex-col sm:flex-row justify-center items-center gap-3 max-w-md mx-auto"
+          className="flex gap-2"
         >
           <input
             type="email"
@@ -60,74 +61,63 @@ export default function Footer() {
               setEmail(e.target.value);
               setStatus("idle");
             }}
-            placeholder="Enter your email"
+            placeholder="you@email.com"
             required
-            className={`w-full sm:w-auto flex-1 px-4 py-2 border rounded-lg bg-white dark:bg-neutral-800 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 ${
+            className={`flex-1 text-sm px-3 py-2 border rounded-md bg-white dark:bg-neutral-900 text-neutral-900 dark:text-white focus:outline-none focus:border-neutral-400 dark:focus:border-neutral-500 ${
               status === "error"
-                ? "border-red-500 focus:ring-red-500"
-                : "border-gray-300 dark:border-neutral-700 focus:ring-blue-500"
+                ? "border-red-400"
+                : "border-neutral-200 dark:border-neutral-700"
             }`}
           />
-
           <button
             type="submit"
             disabled={status === "loading"}
-            className="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition disabled:opacity-50"
+            className="text-sm font-medium px-4 py-2 bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 rounded-md hover:bg-neutral-700 dark:hover:bg-neutral-200 transition-colors disabled:opacity-50"
           >
             {status === "loading"
-              ? "Subscribing..."
+              ? "..."
               : status === "success"
-                ? "✅ Subscribed!"
+                ? "Done"
                 : "Subscribe"}
           </button>
         </form>
 
         {status === "error" && (
-          <p className="text-red-500 text-sm">
+          <p className="text-red-500 text-xs">
             Please enter a valid email address.
           </p>
         )}
+      </div>
 
-        <div className="mt-6 text-sm text-gray-600 dark:text-gray-400 space-y-2">
-          <p>
-            © 2025 PitchPost | Made and Maintained by{" "}
-            <a
-              href="https://asraygopa.me"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-medium text-blue-600 dark:text-blue-400 hover:underline"
-            >
-              Asray Gopa
-            </a>
-          </p>
-          <p>
-            Contact:{" "}
-            <a
-              href="mailto:asray@scalar.news"
-              className="text-blue-600 dark:text-blue-400 hover:underline"
-            >
-              asray@scalar.news
-            </a>
-          </p>
-        </div>
+      <div className="max-w-5xl mx-auto mt-10 pt-6 border-t border-neutral-200 dark:border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500 dark:text-neutral-400">
+        <p>
+          &copy; 2025 PitchPost &middot; Made by{" "}
+          <a
+            href="https://asraygopa.me"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-neutral-700 dark:text-neutral-300 underline underline-offset-2 hover:no-underline"
+          >
+            Asray Gopa
+          </a>
+        </p>
 
-        {/* ✅ Buy Me a Coffee Button */}
-        <div className="flex justify-center mt-8">
+        <div className="flex items-center gap-4">
+          <a
+            href="mailto:asray@scalar.news"
+            className="hover:text-neutral-700 dark:hover:text-neutral-300 transition-colors"
+          >
+            Contact
+          </a>
           <a
             href="https://account.venmo.com/u/asray-gopa"
             target="_blank"
             rel="noopener noreferrer"
-            className="
-              mt-2 bg-[#FFDD00] px-6 py-3 rounded-xl 
-              border-4 border-black text-black font-bold 
-              text-lg tracking-widest font-mono
-              transition-transform duration-200 hover:scale-105
-            "
+            className="hover:text-neutral-700 dark:hover:text-neutral-300 transition-colors"
           >
-            ☕ Buy Me A Coffee
+            Support
           </a>
         </div>
-        
       </div>
     </footer>
   );

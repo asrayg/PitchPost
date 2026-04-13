@@ -117,25 +117,33 @@ export default function HomePage() {
   return (
     <>
       <Header />
-      <main className="max-w-6xl mx-auto px-4 py-10 space-y-16">
-        {/* 🔹 Header + Filters */}
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-          <h1 className="text-4xl font-bold tracking-tight">
-            Pitch Competitions
-          </h1>
+      <main className="max-w-5xl mx-auto px-6 py-12 space-y-14">
+        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+          <div>
+            <h1 className="text-3xl font-semibold tracking-tight text-neutral-900 dark:text-white">
+              Pitch Competitions
+            </h1>
+            <p className="mt-1 text-sm text-neutral-500 dark:text-neutral-400">
+              Browse and track upcoming competitions
+            </p>
+          </div>
 
-          <div className="flex flex-wrap gap-3 items-center">
+          <div className="flex flex-wrap gap-2 items-center">
             <button
               onClick={() => setShowMyComps(!showMyComps)}
-              className="text-sm bg-gradient-to-r from-blue-600 to-blue-400 text-white px-4 py-1.5 rounded-lg shadow hover:opacity-90 transition"
+              className={`text-sm px-3.5 py-1.5 rounded-md border transition-colors ${
+                showMyComps
+                  ? "bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 border-transparent"
+                  : "bg-white dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border-neutral-200 dark:border-neutral-700 hover:border-neutral-400 dark:hover:border-neutral-500"
+              }`}
             >
-              {showMyComps ? "Show All" : "Show My Competitions"}
+              {showMyComps ? "Show All" : "My Competitions"}
             </button>
 
             <select
               onChange={(e) => setFilter(e.target.value)}
               value={filter}
-              className="text-sm bg-gray-100 dark:bg-neutral-800 px-3 py-2 rounded-lg focus:outline-none hover:bg-gray-200 dark:hover:bg-neutral-700"
+              className="text-sm bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-700 px-3 py-1.5 rounded-md text-neutral-700 dark:text-neutral-300 focus:outline-none focus:border-neutral-400 dark:focus:border-neutral-500"
             >
               <option value="all">All</option>
               <option value="College">College</option>
@@ -149,7 +157,7 @@ export default function HomePage() {
             <select
               onChange={(e) => setDateFilter(e.target.value)}
               value={dateFilter}
-              className="text-sm bg-gray-100 dark:bg-neutral-800 px-3 py-2 rounded-lg focus:outline-none hover:bg-gray-200 dark:hover:bg-neutral-700"
+              className="text-sm bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-700 px-3 py-1.5 rounded-md text-neutral-700 dark:text-neutral-300 focus:outline-none focus:border-neutral-400 dark:focus:border-neutral-500"
             >
               <option value="all">All Dates</option>
               <option value="thisMonth">This Month</option>
@@ -159,37 +167,44 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* 🔹 Scrollable Sections */}
         {[
           {
-            title: "Upcoming Competitions — Open",
+            id: "upcoming",
+            title: "Open",
+            subtitle: "Accepting applications",
             data: filterByUser(upcomingActive),
           },
           {
-            title: "Upcoming Competitions — Deadline Passed",
+            id: "upcoming-closed",
+            title: "Deadline Passed",
+            subtitle: "Applications closed, event upcoming",
             data: filterByUser(upcomingClosed),
           },
           {
-            title: "Past Competitions",
+            id: "past",
+            title: "Past",
+            subtitle: "Completed competitions",
             data: filterByUser(past),
           },
-        ].map(({ title, data }, idx) => (
-          <section
-            key={idx}
-            className="bg-gray-50 dark:bg-neutral-900/60 rounded-2xl shadow-sm border border-gray-200 dark:border-neutral-800 p-6"
-          >
-            <h2 className="text-2xl font-semibold mb-4 bg-gradient-to-r from-blue-600 to-purple-500 bg-clip-text text-transparent">
-              {title}
-            </h2>
+        ].map(({ id, title, subtitle, data }) => (
+          <section key={id} id={id}>
+            <div className="mb-4">
+              <h2 className="text-lg font-medium text-neutral-900 dark:text-white">
+                {title}
+              </h2>
+              <p className="text-sm text-neutral-500 dark:text-neutral-400">
+                {subtitle}
+              </p>
+            </div>
 
             <div
-              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 overflow-y-auto p-2 custom-scrollbar"
+              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 overflow-y-auto pr-1"
               style={{ maxHeight: "550px" }}
             >
               {data.length > 0 ? (
                 data.map((comp) => <CompetitionCard key={comp.id} comp={comp} />)
               ) : (
-                <p className="text-gray-500 dark:text-gray-400 italic">
+                <p className="text-sm text-neutral-400 dark:text-neutral-500 py-8">
                   No competitions found.
                 </p>
               )}
@@ -197,34 +212,21 @@ export default function HomePage() {
           </section>
         ))}
 
-        {/* 🔹 Map Section */}
-        <section
-          id="map"
-          className="mt-12 relative z-10 bg-gray-50 dark:bg-neutral-900/60 rounded-2xl p-6 shadow-sm border border-gray-200 dark:border-neutral-800"
-        >
-          <h2 className="text-2xl font-semibold mb-4 bg-gradient-to-r from-green-600 to-teal-500 bg-clip-text text-transparent">
-            Competition Map
-          </h2>
+        <section id="map">
+          <div className="mb-4">
+            <h2 className="text-lg font-medium text-neutral-900 dark:text-white">
+              Map
+            </h2>
+            <p className="text-sm text-neutral-500 dark:text-neutral-400">
+              Find competitions near you
+            </p>
+          </div>
           <MapView competitions={competitions} />
         </section>
       </main>
 
       <AdBanner />
       <Footer />
-
-      {/* Custom Scrollbar Styling */}
-      <style jsx global>{`
-        .custom-scrollbar::-webkit-scrollbar {
-          width: 6px;
-        }
-        .custom-scrollbar::-webkit-scrollbar-thumb {
-          background: rgba(100, 100, 100, 0.4);
-          border-radius: 10px;
-        }
-        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-          background: rgba(100, 100, 100, 0.7);
-        }
-      `}</style>
     </>
   );
 }

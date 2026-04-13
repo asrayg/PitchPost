@@ -79,7 +79,7 @@ export default function MapView({ competitions }: { competitions: Competition[] 
   }, [competitions]);
 
   return (
-    <div className="h-[500px] w-full mt-8 rounded-xl overflow-hidden">
+    <div className="h-[500px] w-full rounded-lg overflow-hidden border border-neutral-200 dark:border-neutral-800">
       <MapContainer
         center={userLocation || [39.8283, -98.5795]} // Default: center of U.S.
         zoom={userLocation ? 6 : 4}
