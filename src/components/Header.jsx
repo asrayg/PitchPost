@@ -8,7 +8,6 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
-  // 🔹 Add subtle shadow on scroll
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 20);
     window.addEventListener("scroll", handleScroll);
@@ -18,36 +17,33 @@ export default function Header() {
   const NavLink = ({ href, label }) => (
     <Link
       href={href}
-      className="relative text-gray-700 dark:text-gray-300 font-medium hover:text-blue-600 dark:hover:text-blue-400 transition group"
+      className="text-neutral-500 dark:text-neutral-400 text-sm font-medium hover:text-neutral-900 dark:hover:text-white transition-colors"
     >
       {label}
-      <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-600 dark:bg-blue-400 group-hover:w-full transition-all duration-300"></span>
     </Link>
   );
 
   return (
     <header
-      className={`sticky top-0 z-50 backdrop-blur-md transition-all ${
+      className={`sticky top-0 z-50 transition-all border-b ${
         scrolled
-          ? "bg-white/70 dark:bg-neutral-900/70 shadow-md"
-          : "bg-white/50 dark:bg-neutral-900/50 border-b border-gray-200/50 dark:border-neutral-800/50"
+          ? "bg-white/80 dark:bg-neutral-950/80 backdrop-blur-sm border-neutral-200 dark:border-neutral-800"
+          : "bg-white dark:bg-neutral-950 border-transparent"
       }`}
     >
-      <div className="max-w-6xl mx-auto flex justify-between items-center px-6 py-3">
-        {/* 🔹 Logo + Title */}
-        <Link href="/" className="flex items-center gap-2">
+      <div className="max-w-5xl mx-auto flex justify-between items-center px-6 py-4">
+        <Link href="/" className="flex items-center gap-2.5">
           <img
             src="/pitchpost_logo.png"
             alt="PitchPost logo"
-            className="h-9 w-9 rounded-lg shadow-sm"
+            className="h-8 w-8 rounded-md"
           />
-          <h1 className="text-2xl font-extrabold tracking-tight text-gray-900 dark:text-white">
-            Pitch<span className="text-blue-600">Post</span>
-          </h1>
+          <span className="text-lg font-semibold tracking-tight text-neutral-900 dark:text-white">
+            PitchPost
+          </span>
         </Link>
 
-        {/* 🔹 Desktop Navigation */}
-        <nav className="hidden md:flex items-center space-x-8">
+        <nav className="hidden md:flex items-center gap-8">
           <NavLink href="#upcoming" label="Upcoming" />
           <NavLink href="#past" label="Past" />
           <NavLink href="#map" label="Map" />
@@ -56,46 +52,44 @@ export default function Header() {
             href="https://forms.gle/Ujare6w8eHNj7K8GA"
             target="_blank"
             rel="noopener noreferrer"
-            className="ml-3 px-4 py-2.5 bg-gradient-to-r from-blue-600 to-indigo-500 text-white font-semibold rounded-lg shadow hover:opacity-90 hover:shadow-lg transition"
+            className="text-sm font-medium px-4 py-2 bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 rounded-md hover:bg-neutral-700 dark:hover:bg-neutral-200 transition-colors"
           >
             Submit
           </a>
         </nav>
 
-        {/* 🔹 Mobile Menu Button */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
-          className="md:hidden text-gray-700 dark:text-gray-200 focus:outline-none"
+          className="md:hidden text-neutral-600 dark:text-neutral-300"
         >
-          {menuOpen ? <X size={26} /> : <Menu size={26} />}
+          {menuOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
       </div>
 
-      {/* 🔹 Mobile Menu Dropdown */}
       <div
-        className={`md:hidden overflow-hidden transition-[max-height] duration-500 ${
-          menuOpen ? "max-h-80" : "max-h-0"
+        className={`md:hidden overflow-hidden transition-[max-height] duration-300 ${
+          menuOpen ? "max-h-64" : "max-h-0"
         }`}
       >
-        <div className="bg-white/90 dark:bg-neutral-900/90 backdrop-blur-md border-t border-gray-200 dark:border-neutral-800 flex flex-col px-6 py-4 space-y-3">
+        <div className="border-t border-neutral-200 dark:border-neutral-800 flex flex-col px-6 py-4 gap-3">
           <Link
             href="#upcoming"
             onClick={() => setMenuOpen(false)}
-            className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
+            className="text-sm text-neutral-600 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors"
           >
             Upcoming
           </Link>
           <Link
             href="#past"
             onClick={() => setMenuOpen(false)}
-            className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
+            className="text-sm text-neutral-600 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors"
           >
             Past
           </Link>
           <Link
             href="#map"
             onClick={() => setMenuOpen(false)}
-            className="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
+            className="text-sm text-neutral-600 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors"
           >
             Map
           </Link>
@@ -104,7 +98,7 @@ export default function Header() {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setMenuOpen(false)}
-            className="mt-2 px-4 py-2.5 bg-gradient-to-r from-blue-600 to-indigo-500 text-white rounded-lg text-center shadow hover:opacity-90 transition"
+            className="text-sm font-medium mt-1 px-4 py-2 bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 rounded-md text-center hover:bg-neutral-700 dark:hover:bg-neutral-200 transition-colors"
           >
             Submit
           </a>

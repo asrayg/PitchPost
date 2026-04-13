@@ -6,7 +6,6 @@ export default function CompetitionCard({ comp }) {
   const [applied, setApplied] = useState(false);
   const [toApply, setToApply] = useState(false);
 
-  // ✅ Load local storage status
   useEffect(() => {
     const appliedList = JSON.parse(localStorage.getItem("appliedList") || "[]");
     const toApplyList = JSON.parse(localStorage.getItem("toApplyList") || "[]");
@@ -15,7 +14,6 @@ export default function CompetitionCard({ comp }) {
     setToApply(toApplyList.includes(comp.id));
   }, [comp.id]);
 
-  // ✅ Update local storage
   const handleCheckboxChange = (type) => {
     const key = type === "applied" ? "appliedList" : "toApplyList";
     const current = JSON.parse(localStorage.getItem(key) || "[]");
@@ -29,7 +27,6 @@ export default function CompetitionCard({ comp }) {
     else setToApply(!toApply);
   };
 
-  // ✅ Calculate days to deadline
   const today = new Date();
   const deadline = new Date(comp.deadline);
   const diffDays = Math.ceil(
@@ -38,60 +35,62 @@ export default function CompetitionCard({ comp }) {
 
   const deadlineText =
     diffDays > 1
-      ? `Apply within ${diffDays} days`
+      ? `${diffDays} days left`
       : diffDays === 1
-        ? "Apply by tomorrow!"
+        ? "Due tomorrow"
         : diffDays === 0
-          ? "Deadline is today!"
+          ? "Due today"
           : "Deadline passed";
 
   const deadlineColor =
     diffDays < 0
-      ? "text-red-600 font-semibold"
+      ? "text-red-500 dark:text-red-400"
       : diffDays <= 3
-        ? "text-orange-500 font-semibold"
-        : "text-green-600 font-semibold";
+        ? "text-amber-600 dark:text-amber-400"
+        : "text-neutral-500 dark:text-neutral-400";
 
   return (
     <>
-      {/* 🧩 Card */}
       <div
         onClick={() => setOpen(true)}
-        className="relative bg-white dark:bg-neutral-900 shadow-md rounded-2xl p-5 flex flex-col justify-between hover:shadow-lg hover:-translate-y-1 transition cursor-pointer"
+        className="bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-lg p-4 flex flex-col justify-between hover:border-neutral-400 dark:hover:border-neutral-600 transition-colors cursor-pointer"
       >
         <div>
-          <h2 className="text-lg font-semibold text-gray-900 dark:text-gray-100">
+          <h2 className="text-sm font-medium text-neutral-900 dark:text-white leading-snug">
             {comp.name}
           </h2>
-          <p className="text-gray-600 dark:text-gray-400 text-sm">
+          <p className="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5">
             {comp.location}
           </p>
 
-          <div className="mt-3 text-sm space-y-1">
-            <p className="text-gray-700 dark:text-gray-300">
-              💰 <span className="font-medium">Prize:</span> {comp.prize}
-            </p>
-            <p className="text-gray-700 dark:text-gray-300">
-              📅 <span className="font-medium">Date:</span> {comp.date}
-            </p>
-            <p className="text-gray-700 dark:text-gray-300">
-              🏷️ <span className="font-medium">Category:</span> {comp.category}
-            </p>
+          <div className="mt-3 space-y-1 text-xs text-neutral-600 dark:text-neutral-300">
+            <div className="flex justify-between">
+              <span>Prize</span>
+              <span className="font-medium text-neutral-900 dark:text-white">{comp.prize}</span>
+            </div>
+            <div className="flex justify-between">
+              <span>Date</span>
+              <span>{comp.date}</span>
+            </div>
+            <div className="flex justify-between">
+              <span>Category</span>
+              <span>{comp.category}</span>
+            </div>
           </div>
         </div>
 
-        <div className="mt-4 flex items-center justify-between">
-          <p className={`${deadlineColor} text-xs sm:text-sm`}>
-            ⏰ {deadlineText}
+        <div className="mt-3 pt-3 border-t border-neutral-100 dark:border-neutral-800 flex items-center justify-between">
+          <p className={`${deadlineColor} text-xs`}>
+            {deadlineText}
           </p>
-          <div className="flex gap-1">
+          <div className="flex gap-1.5">
             {applied && (
-              <span className="bg-green-500 text-white text-[10px] px-1 py-0.5 rounded-full">
+              <span className="text-[10px] px-1.5 py-0.5 rounded bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 font-medium">
                 Applied
               </span>
             )}
             {toApply && (
-              <span className="bg-blue-500 text-white text-[10px] px-1 py-0.5 rounded-full">
+              <span className="text-[10px] px-1.5 py-0.5 rounded border border-neutral-300 dark:border-neutral-600 text-neutral-600 dark:text-neutral-300 font-medium">
                 To Apply
               </span>
             )}
@@ -99,115 +98,118 @@ export default function CompetitionCard({ comp }) {
         </div>
       </div>
 
-      {/* 🪟 Modal */}
-      
       {open && (
         <div
-          className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/50 backdrop-blur-sm px-4"
+          className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/40 px-4"
           onClick={() => setOpen(false)}
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative bg-white dark:bg-neutral-900 rounded-2xl w-full max-w-lg p-6 shadow-2xl border border-gray-200 dark:border-neutral-800"
+            className="relative bg-white dark:bg-neutral-900 rounded-lg w-full max-w-lg p-6 shadow-lg border border-neutral-200 dark:border-neutral-800"
           >
             <button
-              className="absolute top-3 right-3 text-gray-400 hover:text-gray-800 dark:hover:text-gray-200"
+              className="absolute top-4 right-4 text-neutral-400 hover:text-neutral-700 dark:hover:text-neutral-200 transition-colors"
               onClick={() => setOpen(false)}
             >
-              ✕
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M12 4L4 12M4 4l8 8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/>
+              </svg>
             </button>
 
-            {/* Header */}
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-1">
+            <h2 className="text-xl font-semibold text-neutral-900 dark:text-white pr-8">
               {comp.name}
             </h2>
-            <p className="text-gray-500 dark:text-gray-400 text-sm mb-5">
-              {comp.location} • {comp.mode}
+            <p className="text-sm text-neutral-500 dark:text-neutral-400 mt-1">
+              {comp.location} &middot; {comp.mode}
             </p>
 
-            {/* Body */}
-            <div className="space-y-3 text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
-              <p>
-                🏷️ <span className="font-medium">Category:</span>{" "}
-                {comp.category}
-              </p>
+            <div className="mt-5 space-y-2.5 text-sm text-neutral-700 dark:text-neutral-300">
+              <div className="flex justify-between">
+                <span className="text-neutral-500 dark:text-neutral-400">Category</span>
+                <span>{comp.category}</span>
+              </div>
               {comp.focus && (
-                <p>
-                  🎯 <span className="font-medium">Focus:</span> {comp.focus}
-                </p>
+                <div className="flex justify-between">
+                  <span className="text-neutral-500 dark:text-neutral-400">Focus</span>
+                  <span>{comp.focus}</span>
+                </div>
               )}
-              <p>
-                💰 <span className="font-medium">Prize:</span> {comp.prize}
-              </p>
+              <div className="flex justify-between">
+                <span className="text-neutral-500 dark:text-neutral-400">Prize</span>
+                <span className="font-medium">{comp.prize}</span>
+              </div>
 
               {comp.prizeDetails?.length > 0 && (
-                <ul className="list-disc pl-5 space-y-1 text-gray-600 dark:text-gray-400">
+                <ul className="list-disc pl-5 space-y-0.5 text-sm text-neutral-500 dark:text-neutral-400">
                   {comp.prizeDetails.map((p, i) => (
                     <li key={i}>{p}</li>
                   ))}
                 </ul>
               )}
 
-              <p>
-                📅 <span className="font-medium">Event Date:</span> {comp.date}
-              </p>
-              <p>
-                🗓️ <span className="font-medium">Deadline:</span>{" "}
-                {comp.deadline}
-              </p>
-              <p className={deadlineColor}>⏰ {deadlineText}</p>
+              <div className="flex justify-between">
+                <span className="text-neutral-500 dark:text-neutral-400">Event Date</span>
+                <span>{comp.date}</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-neutral-500 dark:text-neutral-400">Deadline</span>
+                <span>{comp.deadline}</span>
+              </div>
+              <p className={`${deadlineColor} text-sm`}>{deadlineText}</p>
 
               {comp.criteria && (
-                <p>
-                  📋 <span className="font-medium">Criteria:</span>{" "}
-                  {comp.criteria}
-                </p>
+                <div className="flex justify-between gap-4">
+                  <span className="text-neutral-500 dark:text-neutral-400 shrink-0">Criteria</span>
+                  <span className="text-right">{comp.criteria}</span>
+                </div>
               )}
               {comp.timings && (
-                <p>
-                  🕓 <span className="font-medium">Schedule:</span>{" "}
-                  {comp.timings}
-                </p>
+                <div className="flex justify-between gap-4">
+                  <span className="text-neutral-500 dark:text-neutral-400 shrink-0">Schedule</span>
+                  <span className="text-right">{comp.timings}</span>
+                </div>
               )}
             </div>
 
-            {/* Organizer */}
-            <div className="mt-6 border-t border-gray-200 dark:border-neutral-800 pt-3">
-              <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-2">
+            <div className="mt-5 pt-4 border-t border-neutral-200 dark:border-neutral-800">
+              <h3 className="text-xs font-medium uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-2">
                 Organizer
               </h3>
-              <p>{comp.organizer.name}</p>
-              {comp.organizer.institution && (
-                <p>{comp.organizer.institution}</p>
-              )}
-              {comp.organizer.email && (
-                <a
-                  href={`mailto:${comp.organizer.email}`}
-                  className="text-blue-600 dark:text-blue-400 hover:underline block"
-                >
-                  {comp.organizer.email}
-                </a>
-              )}
-              {comp.organizer.phone && <p>{comp.organizer.phone}</p>}
+              <div className="text-sm text-neutral-700 dark:text-neutral-300 space-y-0.5">
+                <p>{comp.organizer.name}</p>
+                {comp.organizer.institution && (
+                  <p className="text-neutral-500 dark:text-neutral-400">{comp.organizer.institution}</p>
+                )}
+                {comp.organizer.email && (
+                  <a
+                    href={`mailto:${comp.organizer.email}`}
+                    className="text-neutral-900 dark:text-white underline underline-offset-2 hover:no-underline block"
+                  >
+                    {comp.organizer.email}
+                  </a>
+                )}
+                {comp.organizer.phone && <p>{comp.organizer.phone}</p>}
+              </div>
             </div>
 
-            {/* Controls */}
-            <div className="mt-6 flex flex-wrap justify-between items-center gap-3">
-              <div className="flex gap-3">
-                <label className="flex items-center space-x-2 text-gray-800 dark:text-gray-300">
+            <div className="mt-5 pt-4 border-t border-neutral-200 dark:border-neutral-800 flex flex-wrap justify-between items-center gap-3">
+              <div className="flex gap-4 text-sm text-neutral-700 dark:text-neutral-300">
+                <label className="flex items-center gap-1.5 cursor-pointer">
                   <input
                     type="checkbox"
                     checked={applied}
                     onChange={() => handleCheckboxChange("applied")}
+                    className="accent-neutral-900 dark:accent-white"
                   />
                   <span>Applied</span>
                 </label>
 
-                <label className="flex items-center space-x-2 text-gray-800 dark:text-gray-300">
+                <label className="flex items-center gap-1.5 cursor-pointer">
                   <input
                     type="checkbox"
                     checked={toApply}
                     onChange={() => handleCheckboxChange("toApply")}
+                    className="accent-neutral-900 dark:accent-white"
                   />
                   <span>To Apply</span>
                 </label>
@@ -217,7 +219,7 @@ export default function CompetitionCard({ comp }) {
                 href={comp.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition font-medium"
+                className="text-sm font-medium px-4 py-2 bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 rounded-md hover:bg-neutral-700 dark:hover:bg-neutral-200 transition-colors"
               >
                 Apply Now
               </a>
