@@ -133,7 +133,7 @@ export default function HomePage() {
               onClick={() => setShowMyComps(!showMyComps)}
               className={`text-sm px-3.5 py-1.5 rounded-md border transition-colors ${
                 showMyComps
-                  ? "bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 border-transparent"
+                  ? "bg-neutral-100 dark:bg-neutral-800 text-neutral-900 dark:text-white border-neutral-300 dark:border-neutral-600"
                   : "bg-white dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 border-neutral-200 dark:border-neutral-700 hover:border-neutral-400 dark:hover:border-neutral-500"
               }`}
             >

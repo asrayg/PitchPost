@@ -85,7 +85,7 @@ export default function CompetitionCard({ comp }) {
           </p>
           <div className="flex gap-1.5">
             {applied && (
-              <span className="text-[10px] px-1.5 py-0.5 rounded bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 font-medium">
+              <span className="text-[10px] px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-300 font-medium">
                 Applied
               </span>
             )}
@@ -199,7 +199,7 @@ export default function CompetitionCard({ comp }) {
                     type="checkbox"
                     checked={applied}
                     onChange={() => handleCheckboxChange("applied")}
-                    className="accent-neutral-900 dark:accent-white"
+                    className="accent-neutral-500"
                   />
                   <span>Applied</span>
                 </label>
@@ -209,7 +209,7 @@ export default function CompetitionCard({ comp }) {
                     type="checkbox"
                     checked={toApply}
                     onChange={() => handleCheckboxChange("toApply")}
-                    className="accent-neutral-900 dark:accent-white"
+                    className="accent-neutral-500"
                   />
                   <span>To Apply</span>
                 </label>
@@ -219,7 +219,7 @@ export default function CompetitionCard({ comp }) {
                 href={comp.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-sm font-medium px-4 py-2 bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 rounded-md hover:bg-neutral-700 dark:hover:bg-neutral-200 transition-colors"
+                className="text-sm font-medium px-4 py-2 border border-neutral-300 dark:border-neutral-600 text-neutral-700 dark:text-neutral-300 rounded-md hover:border-neutral-500 dark:hover:border-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors"
               >
                 Apply Now
               </a>

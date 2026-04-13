@@ -31,18 +31,6 @@ body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
-::selection {
-  background: #171717;
-  color: #fafafa;
-}
-
-@media (prefers-color-scheme: dark) {
-  ::selection {
-    background: #fafafa;
-    color: #171717;
-  }
-}
-
 ::-webkit-scrollbar {
   width: 6px;
 }

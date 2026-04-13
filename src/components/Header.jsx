@@ -52,7 +52,7 @@ export default function Header() {
             href="https://forms.gle/Ujare6w8eHNj7K8GA"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-sm font-medium px-4 py-2 bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 rounded-md hover:bg-neutral-700 dark:hover:bg-neutral-200 transition-colors"
+            className="text-sm font-medium px-4 py-2 border border-neutral-300 dark:border-neutral-600 text-neutral-700 dark:text-neutral-300 rounded-md hover:border-neutral-500 dark:hover:border-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors"
           >
             Submit
           </a>
